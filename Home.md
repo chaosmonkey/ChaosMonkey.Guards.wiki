@@ -1,1 +1,1 @@
-# Welcome to the ChaosMonkey.Guards wiki!
+Welcome to the ChaosMonkey.Guards wiki!
